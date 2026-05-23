@@ -1,0 +1,15 @@
+average age, salary and years for the employees
+average age = AVERAGE('WA_Fn-UseC_-HR-Employee-Attrition'[Age])
+average salary = AVERAGE('WA_Fn-UseC_-HR-Employee-Attrition'[MonthlyIncome])
+average years = AVERAGE('WA_Fn-UseC_-HR-Employee-Attrition'[YearsAtCompany])
+
+how many employees have left
+employees left = CALCULATE(COUNT('WA_Fn-UseC_-HR-Employee-Attrition'[Attrition]),'WA_Fn-UseC_-HR-Employee-Attrition'[Attrition] ="yes")
+
+
+total employees in the ompany
+total_employees = COUNT('WA_Fn-UseC_-HR-Employee-Attrition'[EmployeeNumber])
+
+
+uniqu count of the departments in the company
+departments = DISTINCTCOUNT('WA_Fn-UseC_-HR-Employee-Attrition'[Department])
